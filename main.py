@@ -17,7 +17,7 @@ OUTPUT = os.path.join(OUTPUT_DIR, "entry.png")
 
 
 def main():
-    # Byte-identical copy of the shipped 1024x1024 image, every run.
+    # Byte-identical copy of the shipped 1024x1024 image (493194 bytes).
     os.makedirs(OUTPUT_DIR, exist_ok=True)
     shutil.copyfile(SOURCE, OUTPUT)
 
